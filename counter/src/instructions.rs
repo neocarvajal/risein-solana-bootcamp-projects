@@ -6,7 +6,7 @@ use solana_program::program_error::ProgramError;
 pub struct UpdateArgs {
     pub value: u32,
 }
-#[derive(Debug, PartialEq, Eq, BorshDeserialize, BorshSerialize)]
+#[derive(Debug, BorshDeserialize, BorshSerialize)]
 pub struct CounterArgs {
     pub value: u32,
 }
